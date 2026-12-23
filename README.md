@@ -5,13 +5,18 @@ Open research project on **signer-side identity assurance**: the construct
 instrument (a deliberately thin observation tool), and the evidence plan (how
 the construct would be validated before any metric claim is made).
 
-**Status: draft, pre-publication.** The book is being assembled; chapters
-beyond Orientation land as their source artifacts freeze.
+**Status: draft.** The book is assembled (31 chapters); the P0 kernel
+(`packages/core/`) is built with its golden tests green. Chapters beyond
+Orientation land as their source artifacts freeze.
 
 ## Layout
 
-- `docs/` — the GitBook source (book: paper spine, instrument, literature,
-  rollout). `docs/SUMMARY.md` is the navigation.
+- `docs/` — the book (paper spine, instrument, literature, rollout).
+  `docs/SUMMARY.md` is the navigation.
+- `packages/core/` — the publishable kernel (P0): effect–depth mismatch with
+  prefix closure and knock-out gates. Pure, no I/O. See its README.
+- `test-vectors/` — golden fixtures E1–E4, shared by the book and the kernel
+  tests.
 - Root README — this file.
 
 ## Reading

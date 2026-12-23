@@ -1,0 +1,28 @@
+{
+  "case": "E2",
+  "name": "FAIL-capped — the reference case, sanitized",
+  "description": "The founding-ceremony state, re-scored under the kernel. Public anchor never exported: gate G2 ('public anchor discoverable by independent fetch') fails. Historical note: under the retired 100-point scale this state displayed 39/100, Tier 1, capped. The kernel reports the deficit and the cap flag; the retired composite is not re-fabricated here (docs/part1/worked-examples.md).",
+  "scored": true,
+  "act": {
+    "actId": "E2",
+    "effectTier": 2,
+    "depth": {
+      "1": { "present": true, "corroboration": "asserted", "source": "device-bound authenticator, key ceremony 2026-12" },
+      "2": { "present": false, "corroboration": "asserted", "source": "binding partial — public anchor never exported (G2)" },
+      "3": { "present": false, "corroboration": "asserted", "source": "" },
+      "4": { "present": false, "corroboration": "asserted", "source": "" },
+      "5": { "present": false, "corroboration": "asserted", "source": "" },
+      "6": { "present": false, "corroboration": "asserted", "source": "" }
+    },
+    "gates": [
+      { "id": "G2", "pass": false, "reason": "public anchor not externally discoverable — independent fetch never performed" }
+    ]
+  },
+  "expected": {
+    "prefixDepth": 1,
+    "edm": 1,
+    "capped": true,
+    "cappedByGates": ["G2"],
+    "label": "self-assessed"
+  }
+}

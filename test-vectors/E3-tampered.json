@@ -1,0 +1,27 @@
+{
+  "case": "E3",
+  "name": "Tampered — integrity failure, not scored by the kernel",
+  "description": "E1's bundle with one log entry altered post-hoc: chain hash mismatch at seq k. The tampered bundle is evidence-identical to the clean one — the tampering lives in the chain, which the kernel never reads. Chain verification is P1 (log) / P4 (verifier); expected upstream behavior is rejection with a precise reason and the bundle returned unsigned, EDM not computed (docs/part3/threat-model.md).",
+  "scored": false,
+  "integrityFailure": {
+    "kind": "chain-hash-mismatch",
+    "seq": 3,
+    "expectedBehavior": "verifier rejects with precise reason; bundle returned unsigned; EDM not computed"
+  },
+  "act": {
+    "actId": "E3",
+    "effectTier": 1,
+    "depth": {
+      "1": { "present": true, "corroboration": "asserted", "source": "device-bound authenticator, key ceremony 2026-12" },
+      "2": { "present": true, "corroboration": "asserted", "source": "binding statement verified at L2" },
+      "3": { "present": true, "corroboration": "externally-corroborated", "source": "own identity claim, third-party verified" },
+      "4": { "present": false, "corroboration": "asserted", "source": "" },
+      "5": { "present": false, "corroboration": "asserted", "source": "" },
+      "6": { "present": false, "corroboration": "asserted", "source": "" }
+    },
+    "gates": []
+  },
+  "expected": {
+    "notScored": true
+  }
+}

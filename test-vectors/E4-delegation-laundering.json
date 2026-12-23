@@ -1,0 +1,26 @@
+{
+  "case": "E4",
+  "name": "Delegation laundering — tier 4, L4 without L2",
+  "description": "Act at effect tier 4 (transaction) carries a signed delegation credential (L4) but the key is not bound to any person (L2 absent). Under the rejected max-aggregation this scored depth 4, EDM 0 — green-lit, the exact laundering the metric exists to catch. Under prefix closure: depth stops at L1, edm 3, knock-out G-AUTH-UNBOUND fires (docs/part1/delegation-laundering.md).",
+  "scored": true,
+  "act": {
+    "actId": "E4",
+    "effectTier": 4,
+    "depth": {
+      "1": { "present": true, "corroboration": "asserted", "source": "device-bound authenticator" },
+      "2": { "present": false, "corroboration": "asserted", "source": "no proofing, no binding statement — key unbound to any person" },
+      "3": { "present": false, "corroboration": "asserted", "source": "" },
+      "4": { "present": true, "corroboration": "asserted", "source": "signed delegation credential" },
+      "5": { "present": false, "corroboration": "asserted", "source": "" },
+      "6": { "present": false, "corroboration": "asserted", "source": "" }
+    },
+    "gates": []
+  },
+  "expected": {
+    "prefixDepth": 1,
+    "edm": 3,
+    "capped": true,
+    "cappedByGates": ["G-AUTH-UNBOUND"],
+    "label": "self-assessed"
+  }
+}

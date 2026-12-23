@@ -1,0 +1,12 @@
+{
+  "name": "@idzero/core",
+  "version": "0.1.0",
+  "description": "IDZero publishable kernel — effect-depth mismatch metric with prefix closure and knock-out gates. Pure, no I/O.",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}
