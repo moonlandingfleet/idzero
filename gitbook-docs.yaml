@@ -5,6 +5,7 @@
 # space is live; changing it makes GitBook treat the space as replaced.
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
+  title: IDZero
   structure:
     - type: space
       key: idzero
