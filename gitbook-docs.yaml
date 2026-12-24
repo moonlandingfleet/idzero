@@ -11,5 +11,6 @@ site:
       key: idzero
       title: IDZero
       path: idzero
+      default: true
       content:
         directory: ./docs
