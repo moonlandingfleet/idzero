@@ -1,0 +1,12 @@
+{
+  "name": "@idzero/log",
+  "version": "0.1.0",
+  "description": "IDZero append-only hash-chained act log — sign-at-write-time, precise tamper rejection, hardware-pluggable signing seam. Zero runtime dependencies.",
+  "type": "module",
+  "engines": {
+    "node": ">=23.6"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

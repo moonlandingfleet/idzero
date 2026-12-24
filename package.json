@@ -2,10 +2,10 @@
   "name": "idzero",
   "version": "0.1.0",
   "private": true,
-  "description": "IDZero — open research on signer-side identity assurance. Book in docs/, kernel in packages/core.",
+  "description": "IDZero — open research on signer-side identity assurance. Book in docs/, kernel in packages/core, act log in packages/log.",
   "scripts": {
-    "test": "node --test packages/core/test/golden.test.ts packages/core/test/properties.test.ts",
-    "typecheck": "tsc -p packages/core/tsconfig.json"
+    "test": "node --test packages/core/test/golden.test.ts packages/core/test/properties.test.ts packages/log/test/golden.test.ts packages/log/test/properties.test.ts",
+    "typecheck": "tsc -p packages/core/tsconfig.json && tsc -p packages/log/tsconfig.json"
   },
   "engines": {
     "node": ">=23.6"

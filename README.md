@@ -6,8 +6,9 @@ instrument (a deliberately thin observation tool), and the evidence plan (how
 the construct would be validated before any metric claim is made).
 
 **Status: draft.** The book is assembled (31 chapters); the P0 kernel
-(`packages/core/`) is built with its golden tests green. Chapters beyond
-Orientation land as their source artifacts freeze.
+(`packages/core/`) and the P1 act log (`packages/log/`) are built with all
+tests green. Chapters beyond Orientation land as their source artifacts
+freeze.
 
 ## Layout
 
@@ -15,8 +16,11 @@ Orientation land as their source artifacts freeze.
   `docs/SUMMARY.md` is the navigation.
 - `packages/core/` — the publishable kernel (P0): effect–depth mismatch with
   prefix closure and knock-out gates. Pure, no I/O. See its README.
-- `test-vectors/` — golden fixtures E1–E4, shared by the book and the kernel
-  tests.
+- `packages/log/` — append-only hash-chained act log (P1): sign-at-write-time,
+  precise tamper rejection, hardware-pluggable signing seam. Zero runtime
+  dependencies. See its README.
+- `test-vectors/` — golden fixtures E1–E4, shared by the book, the kernel, and
+  the log tests (E3 is the tampered-bundle negative case the log rejects).
 - Root README — this file.
 
 ## Reading
