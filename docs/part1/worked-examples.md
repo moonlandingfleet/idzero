@@ -27,7 +27,7 @@ gallery of failures.
 ≥16 further bundles: borderline pairs around each tier boundary; a
 QSC-with-shallow-L3 case (the stress case from the ladder chapter); a
 synced-passkey L1 case (SP 800-63-4 admits syncable authenticators at AAL2 —
-L1 must distinguish device-bound vs synced, ☆ open item); and ≥2
+L1 must distinguish device-bound vs synced, ★ verified 2026-12-25 (SP 800-63-4 App. B)); and ≥2
 corroboration-on vs corroboration-off twins exercising the
 asserted/externally-corroborated axis.
 

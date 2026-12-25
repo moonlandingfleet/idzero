@@ -15,9 +15,9 @@ domain it belongs to and by what it presupposes:
 | L1 possession | Authenticator assurance | NIST AAL1; eIDAS LoA low | Does *some* authenticator exist? |
 | L2 binding | Identity proofing | NIST IAL2/IAL3; eIDAS notifiable scheme | Is the authenticator bound to *this person*? |
 | L3 claims | Attribute verification | NIST IAL2 attributes; OIDC-IA `verified_claims` | Are asserted attributes third-party verified? |
-| L4 authority | Delegation / access control | OAuth (RFC 8693), AP2 mandate chains ☆ | Is this actor *authorized* to act for the persona? |
-| L5 intent | Transaction binding | WYSIWYS, SCAL2 (EN 419 241-2 ☆), PSD2 dynamic linking | Was the signer shown *this* effect? |
-| L6 accountability | Legal effect / non-repudiation | eIDAS Art. 25 qualified signature; QSC | Would a court attach liability to this act? |
+| L4 authority | Delegation / access control | OAuth (RFC 8693 ★), AP2 mandate chains ★ (v0.2 — FIDO Alliance; agent-to-agent out of scope) | Is this actor *authorized* to act for the persona? |
+| L5 intent | Transaction binding | WYSIWYS (academic — Landrock & Pedersen 1998 ★), ~~SCAL2 (EN 419 241-2)~~ struck — nonexistent (register), PSD2 dynamic linking ★ | Was the signer shown *this* effect? |
+| L6 accountability | Legal effect / non-repudiation | eIDAS Art. 25(2) qualified-signature effect ★; QSC (QTSP liability Art. 13/24) | Would a court attach liability to this act? |
 
 Four domains, no claimed natural order. The defense of the ordering is the
 dependency relation, below.

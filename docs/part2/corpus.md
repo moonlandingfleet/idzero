@@ -30,7 +30,7 @@ verdicts, so that regressions are mechanical, not remembered.
    corroborated and once not — exercising the asserted-vs-corroborated axis.
 7. **≥1 synced-authenticator L1 case** — because synced passkeys break naive
    possession semantics (SP 800-63-4 admits syncable authenticators at AAL2;
-   L1 must distinguish device-bound vs synced — ☆ open verification item).
+   L1 must distinguish device-bound vs synced — ★ verified 2026-12-25 (SP 800-63-4 App. B)).
 8. Bundles are **synthetic or consented** wherever real flows are referenced;
    no unsanitized real-world bundles enter the corpus or the book.
 

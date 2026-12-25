@@ -22,10 +22,10 @@ Each status below was checked against the publishing body itself, not a secondar
 | **C2PA Technical Specification** | Joint Development Foundation | published (v2.1 line) | current | spec.c2pa.org |
 | **OpenTimestamps client** | OSS | active — 440 stars / 127 forks | 2026 | github.com/opentimestamps/opentimestamps-client |
 
-### Two downgrades
+### One downgrade, one correction
 
 - **Agent Authenticator.** The real document is **`draft-ganesan-agent-authenticator-00`, "Agent Authenticator: Hardware-Bound, Origin-Bound Authentication for AI Agents", 2026-11-15, status "I-D Exists"** — revision 00, individual draft, no working-group adoption. It states the exact problem of hardware-bound, origin-bound agent authentication, so it is worth reading, but under the rule *"never depend on a draft that can break"* it is quarantined, not adopted.
-- **NIST SP 800-63-4.** Could not be verified (transport failure at check time). SP 800-63-3 (June 2017) is the long-standing published edition. Treat **800-63-4 as [U]**; do not cite it as final in any instrument.
+- **NIST SP 800-63-4 — corrected 2026-12-25.** ~~Could not be verified (transport failure at check time)… do not cite it as final~~ **★ Final, July 2025 — DOI 10.6028/NIST.SP.800-63-4 (csrc.nist.gov). The check-time [U] was a transport failure, not absence; citable as final.** Authenticator text: SP 800-63B-4. Syncable authenticators: permitted AAL1/AAL2 (Appendix B), prohibited AAL3.
 
 Still **[U]**, unchanged: did:key is a W3C Community Group report, not a Recommendation (DID Core *is* a Recommendation); IEEE P3863/P3864; WIPO Global ID.
 

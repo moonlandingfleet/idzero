@@ -23,7 +23,7 @@ pre-answer for every clause — and the one question left openly unanswered.*
 | "scalar inert where gates bind" | Accepted as design: **the scalar is declared display; the gate is the decision surface**; weight sensitivity ships with the artifact | Gates + Sensitivity chapters |
 | "no rater agreement / external criterion" | Pre-registered protocol exists: ≥20-bundle corpus, blinded pilot, κ ≥ 0.6 usable / < 0.4 kill; **no agreement data exists yet** and none is claimed | Corpus + Rubric chapters |
 | "no decision-relevance evidence" | Open. The project's honest position: decision-relevance is the load-bearing clause with zero evidence to date; it is the first thing external validation must attack | Kill conditions chapter |
-| "reduces to renaming existing signaling" | The *scaling principle* is anticipated and admitted (RFC 9470 ★, PSD2 ★, OIDC-IA ☆). The residual claim is the operationalization: per-act signer-side deficit + gating + longitudinal register + open-loop corroboration. The crosswalk's last column is the test of whether even that survives | Crosswalk chapter |
+| "reduces to renaming existing signaling" | The *scaling principle* is anticipated and admitted (RFC 9470 ★, PSD2 ★, OIDC-IA ★). The residual claim is the operationalization: per-act signer-side deficit + gating + longitudinal register + open-loop corroboration. The crosswalk's last column is the test of whether even that survives | Crosswalk chapter |
 
 ## The question with no answer yet
 

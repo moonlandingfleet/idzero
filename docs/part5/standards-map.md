@@ -53,7 +53,7 @@ In summary, the mechanism is a **k-of-n Ed25519 quorum over device-bound keys**,
 | A root that accredits downstream keys | **OpenID Federation 1.0** Trust Anchor → Entity Statements; eIDAS trusted lists | final / regulation |
 | Strike-through revocation, never delete | **W3C DID Core** + revocation registries; CRL/OCSP pattern | final |
 | `did:key` derived from the published root key | **did:key** method (W3C) | final |
-| "How sure are we it is the signer" | **NIST SP 800-63-3**, AAL1/AAL2/AAL3 — 800-63-4 is not published **[X]** | final |
+| "How sure are we it is the signer" | **NIST SP 800-63-4 ★** (Final July 2025, DOI 10.6028/NIST.SP.800-63-4), AAL1/AAL2/AAL3 — 63-3 superseded (was tagged [X] "not published"; corrected 2026-12-25) | final |
 
 ---
 

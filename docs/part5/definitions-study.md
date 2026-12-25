@@ -169,7 +169,7 @@ Verified against the publishing bodies (2026-12-21). **[U]** = could not be conf
 
 **Assurance and evaluation**
 
-- **NIST SP 800-63-3** — Digital Identity Guidelines (June 2017), the published edition. 800-63-4: **[U]**, not citable as authority yet.
+- **NIST SP 800-63-3** — Digital Identity Guidelines (June 2017), superseded. 800-63-4: **★ Final July 2025 — corrected 2026-12-25 (the source's [U] was a check-time transport failure); DOI 10.6028/NIST.SP.800-63-4; citable as final.**
 - **ISO/IEC 17065** — conformity assessment bodies certifying persons. **[U]**.
 - **eIDAS 2.0** — Regulation (EU) **2024/1183** (a correction of an earlier note that cited 2024/1749), the EU trust-framework pattern: trust lists, qualified trust service providers, the EUDI Wallet.
 

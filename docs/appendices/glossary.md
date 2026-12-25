@@ -17,14 +17,14 @@ Compact definitions, in the order a reader meets them.
 | **QSC** | Qualified Signature Creation device/data (eIDAS); L6-grade evidence, subject to the QSC stress case. |
 | **IAL / AAL / FAL** | NIST SP 800-63-4 identity, authenticator, and federation assurance levels. 63-4 is final (July 2025). |
 | **LoA** | eIDAS assurance level (low / substantial / high). |
-| **SCAL1 / SCAL2** | EN 419 241-2 signature-creation activation levels; SCAL2 = sole control (☆ open item). |
+| **SCAL1 / SCAL2** | ~~EN 419 241-2 signature-creation activation levels~~ **struck 2026-12-24: no 419xxx series exists in ETSI's deliverables; do not cite** (register). |
 | **acr / amr** | OIDC authentication-context reference / authentication-methods reference claims (RFC 8176). |
 | **Step-up** | Re-authentication at higher assurance during a session; operationalized per-act by RFC 9470 (`acr_values`, `max_age`). |
 | **Dynamic linking** | PSD2 RTS Art. 5 binding of SCA to amount + payee per transaction. |
-| **WYSIWYS** | "What You See Is What You Sign" — intent-binding property for displayed content (☆ open item). |
-| **verified_claims** | OIDC Identity Assurance third-party claim-verification evidence structure (☆ locator open). |
+| **WYSIWYS** | "What You See Is What You Sign" — intent-binding property for displayed content. Academic origin ★: Landrock & Pedersen 1998; no standards-body definition. |
+| **verified_claims** | OIDC Identity Assurance third-party claim-verification evidence structure. ★ Final 2024-10-01 (openid.net; register). |
 | **SD-JWT VC** | Selective-disclosure JWT Verifiable Credential; basis for redacted bundle disclosure. |
-| **Device-bound vs synced** | Authenticator classes: non-exportable vs synchronizable (syncable admitted at AAL2 by 63-4; ☆ text verification open). |
+| **Device-bound vs synced** | Authenticator classes: non-exportable vs synchronizable. ★ Verified 2026-12-24 (SP 800-63-4): syncable permitted AAL1/AAL2 per Appendix B, prohibited AAL3; "device-bound" maps to the WebAuthn Backup Eligible flag. |
 | **PKCS#11 / HSM** | Key-protection interfaces; hardware-held signing keys for the act log. |
 | **Delegation laundering** | High-rung authority evidence (L4) over an unbound key (no L2) masking the gap; neutralized by prefix closure. |
 | **Open loop** | Corroboration input from an external party; currently a schema, not a loop (no corroboration exists yet). |
