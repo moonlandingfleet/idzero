@@ -10,6 +10,20 @@ the construct would be validated before any metric claim is made).
 tests green. Chapters beyond Orientation land as their source artifacts
 freeze.
 
+## Positioning — tracing, not tracking
+
+The digital trace already exists; the question is who holds it. Corporate and
+state rails *track* you: they assemble your pattern into a profile they custody,
+and you rent access back to yourself. IDZero sits on the opposite axis:
+*tracing* — you keep the evidence trail of your own acts, signer-side and
+non-custodial, and disclose a proof without handing over the asset.
+
+The work builds only on open, **final** standards — W3C VC / Data Integrity,
+OpenID4VP / VCI / Federation, RFC 3161 + OpenTimestamps, NIST 800-63 — so it
+stays auditable, forkable, and lock-in-free: safety by openness, not by
+promise. Where a service is offered atop this core, it anchors and verifies;
+it never takes custody of keys or data.
+
 ## Layout
 
 - `docs/` — the book (paper spine, instrument, literature, rollout).

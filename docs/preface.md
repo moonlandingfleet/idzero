@@ -7,6 +7,20 @@ construct would be validated), the instrument (the open-source tool that
 observes it), the community plan (how it would be adopted), and the literature
 it stands on.
 
+## Positioning: tracing, not tracking
+
+The digital trace already exists; the question is who holds it. Corporate and
+state rails *track* you — they assemble your pattern into a profile they
+custody, and you rent access back to yourself. This book sits on the opposite
+axis: *tracing*. You keep the evidence trail of your own acts, signer-side and
+non-custodial, and disclose a proof without handing over the asset.
+
+Everything here is built on open, final standards — W3C VC / Data Integrity,
+OpenID4VP / VCI / Federation, RFC 3161 + OpenTimestamps, NIST 800-63 — so the
+work is auditable, forkable, and lock-in-free: safety by openness, not by
+promise. Where a service is offered atop this core, it anchors and verifies; it
+never takes custody of keys or data.
+
 ## How to read it
 
 - **One paragraph of thesis:** the persona assurance evidenced behind a digital
